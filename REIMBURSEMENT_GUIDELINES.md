@@ -26,6 +26,13 @@ Place two items into a document and export/print as a **single PDF**:
 
 ---
 
+## Funding Source Restrictions
+
+* **Alcohol:** Only Program Office Misc funds may cover alcohol. Graduate Assembly and other non-Program-Office funds may not. Include appealing non-alcoholic options so the event is welcoming to people who do not drink.
+* **Venue and location expenses:** Program Office Misc funds may cover venue/location expenses at on- or off-campus locations. Graduate Assembly funds may cover them only for locations in Berkeley.
+
+---
+
 ### 3. Email the Finance Team
 
 Copy the template below, paste it into an email, attach your **PDF**, and send:
